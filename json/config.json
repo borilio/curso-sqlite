@@ -2,15 +2,7 @@
     "nombreCurso": "SQLite",
     "preset": "MiPresetBlue",
     "defaultThemeId": "hud",
-    "temasDisponibles": [
-        "github-light",
-        "github-sepia",
-        "typora",
-        "github-dark",
-        "cervantes",
-        "retro",
-        "hud"
-    ],
+    "temasDisponibles": ["typora", "github-light", "hud", "retro", "github-dark", "github-sepia"],
     "mostrarLigadurasFuentes": true,
     "devMode": true,
     "permitirCodigoFuente": true,
