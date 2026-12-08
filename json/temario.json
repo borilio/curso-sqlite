@@ -170,21 +170,8 @@
       "color": "color-mix(in srgb, #22c55e 12%, transparent)",
       "temas": [
         {
-          "id": "demo",
-          "orden": 1,
-          "titulo": "Demo",
-          "descripcion": "Todo lo que se puede hacer con Markdown en la app (temporal, para consultar)",
-          "archivoMd": "demo.md",
-          "img": "",
-          "emoji": "",
-          "icon": "pi pi-angle-right",
-          "severity": "success",
-          "outlined": false,
-          "habilitado": true
-        },
-        {
           "id": "widgets",
-          "orden": 2,
+          "orden": 1,
           "titulo": "Widgets",
           "descripcion": "Documentación de los widgets (temporal, para consultar)",
           "archivoMd": "widgets.md",
