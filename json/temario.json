@@ -96,7 +96,6 @@
           "outlined": false,
           "habilitado": true
         }
-              
       ]
     },
     {
@@ -112,24 +111,8 @@
       "expandible": true,
       "contraido": true,
       "habilitado": false,
-      "temas": [
-        {
-          "id": "intro-1",
-          "orden": 1,
-          "titulo": "Demo",
-          "descripcion": "Pequeña introducción del curso donde se ven los objetivos del mismo",
-          "archivoMd": "demo.md",
-          "img": "",
-          "emoji": "",
-          "icon": "pi pi-angle-right",
-          "severity": "warn",
-          "outlined": false,
-          "habilitado": true
-        }
-              
-      ]
+      "temas": []
     },
-    
     {
       "id": "pildoras",
       "orden": 3,
@@ -138,7 +121,7 @@
       "descripcion": "Las píldoras de información son secciones breves y concisas que complementan la parte troncal del curso. Aquí encontrarás temas específicos y avanzados que no se abordan en profundidad en el temario troncal.",
       "icon": "pi pi-circle-fill",
       "emoji": "💊",
-      "color": "color-mix(in srgb, var(--p-primary-100) 10%, transparent)", 
+      "color": "color-mix(in srgb, var(--p-primary-100) 10%, transparent)",
       "img": "",
       "expandible": true,
       "contraido": true,
@@ -169,6 +152,48 @@
           "severity": "primary",
           "outlined": false,
           "habilitado": false
+        }
+      ]
+    },
+    {
+      "id": "documentacion",
+      "orden": 4,
+      "titulo": "Documentación",
+      "mostrarTitulo": true,
+      "descripcion": "Documentación de Temar.io (temporal, para consultar; se borra al terminar el curso).",
+      "emoji": "📖",
+      "icon": "pi pi-question-circle",
+      "img": "",
+      "expandible": true,
+      "contraido": true,
+      "habilitado": true,
+      "color": "color-mix(in srgb, #22c55e 12%, transparent)",
+      "temas": [
+        {
+          "id": "demo",
+          "orden": 1,
+          "titulo": "Demo",
+          "descripcion": "Todo lo que se puede hacer con Markdown en la app (temporal, para consultar)",
+          "archivoMd": "demo.md",
+          "img": "",
+          "emoji": "",
+          "icon": "pi pi-angle-right",
+          "severity": "success",
+          "outlined": false,
+          "habilitado": true
+        },
+        {
+          "id": "widgets",
+          "orden": 2,
+          "titulo": "Widgets",
+          "descripcion": "Documentación de los widgets (temporal, para consultar)",
+          "archivoMd": "widgets.md",
+          "img": "",
+          "emoji": "",
+          "icon": "pi pi-angle-right",
+          "severity": "success",
+          "outlined": false,
+          "habilitado": true
         }
       ]
     }

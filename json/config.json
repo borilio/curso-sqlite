@@ -1,11 +1,13 @@
 {
     "nombreCurso": "SQLite",
     "preset": "MiPresetBlue",
-    "defaultThemeId": "hud",
+    "defaultThemeId": "aula-dark",
     "mostrarLigadurasFuentes": true,
     "devMode": true,
     "permitirCodigoFuente": true,
     "guardarPreferencias": false,
+    "widgetsAutomaticos": ["table", "list"],
+    "retardoCarga": true,
     "data": {
         "copyright": "",
         "logos": [
